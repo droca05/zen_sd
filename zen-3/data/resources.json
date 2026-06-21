@@ -1,0 +1,687 @@
+{
+  "source": "seed",
+  "schema": "openreferral-hsds-3.0",
+  "count": 34,
+  "resources": [
+    {
+      "resource_id": "R0000",
+      "name": "Thomas Street Health Center",
+      "service_type": "healthcare",
+      "address": "2015 Thomas Street Houston",
+      "phone": "+1-713-873-4000",
+      "hours": "Mo-Fr 07:30-16:00",
+      "url": "https://www.harrishealth.org/locations-hh/Pages/thomas-street-health-center.aspx",
+      "lat": 29.7767798,
+      "lon": -95.3654605,
+      "zip_zone": 3,
+      "capacity": 13,
+      "max_income": 0,
+      "min_household_size": 0,
+      "last_verified_days_ago": 0,
+      "hsds": {
+        "schema": "openreferral-hsds-3.0",
+        "status": "active"
+      }
+    },
+    {
+      "resource_id": "R0001",
+      "name": "Texas Clinic Healthcare System",
+      "service_type": "healthcare",
+      "address": "",
+      "phone": "",
+      "hours": "Call for hours",
+      "url": "",
+      "lat": 29.816008,
+      "lon": -95.3709074,
+      "zip_zone": 3,
+      "capacity": 39,
+      "max_income": 0,
+      "min_household_size": 0,
+      "last_verified_days_ago": 0,
+      "hsds": {
+        "schema": "openreferral-hsds-3.0",
+        "status": "active"
+      }
+    },
+    {
+      "resource_id": "R0002",
+      "name": "Gramercy Outpatient Surgery Center",
+      "service_type": "healthcare",
+      "address": "2727 Gramercy Street Houston",
+      "phone": "+1-713-660-6900",
+      "hours": "Mo-Fr 06:00-17:00",
+      "url": "https://gramercyoutpatientsurgery.com/",
+      "lat": 29.7039432,
+      "lon": -95.4214091,
+      "zip_zone": 3,
+      "capacity": 39,
+      "max_income": 0,
+      "min_household_size": 0,
+      "last_verified_days_ago": 0,
+      "hsds": {
+        "schema": "openreferral-hsds-3.0",
+        "status": "active"
+      }
+    },
+    {
+      "resource_id": "R0003",
+      "name": "Children's Courtyard",
+      "service_type": "childcare",
+      "address": "",
+      "phone": "",
+      "hours": "Call for hours",
+      "url": "",
+      "lat": 29.8964047,
+      "lon": -95.6574503,
+      "zip_zone": 2,
+      "capacity": 15,
+      "max_income": 0,
+      "min_household_size": 0,
+      "last_verified_days_ago": 0,
+      "hsds": {
+        "schema": "openreferral-hsds-3.0",
+        "status": "active"
+      }
+    },
+    {
+      "resource_id": "R0004",
+      "name": "Kelsey-Seybold Clinic",
+      "service_type": "healthcare",
+      "address": "560 Houston",
+      "phone": "",
+      "hours": "Call for hours",
+      "url": "",
+      "lat": 29.688159,
+      "lon": -95.460684,
+      "zip_zone": 0,
+      "capacity": 30,
+      "max_income": 0,
+      "min_household_size": 0,
+      "last_verified_days_ago": 0,
+      "hsds": {
+        "schema": "openreferral-hsds-3.0",
+        "status": "active"
+      }
+    },
+    {
+      "resource_id": "R0005",
+      "name": "Memorial Hermann Imaging Center",
+      "service_type": "healthcare",
+      "address": "2900 Richmond Avenue Houston",
+      "phone": "",
+      "hours": "Call for hours",
+      "url": "",
+      "lat": 29.734488,
+      "lon": -95.422512,
+      "zip_zone": 3,
+      "capacity": 34,
+      "max_income": 0,
+      "min_household_size": 0,
+      "last_verified_days_ago": 0,
+      "hsds": {
+        "schema": "openreferral-hsds-3.0",
+        "status": "active"
+      }
+    },
+    {
+      "resource_id": "R0006",
+      "name": "Planned Parenthood",
+      "service_type": "healthcare",
+      "address": "",
+      "phone": "",
+      "hours": "Call for hours",
+      "url": "",
+      "lat": 29.706514,
+      "lon": -95.483132,
+      "zip_zone": 2,
+      "capacity": 13,
+      "max_income": 0,
+      "min_household_size": 0,
+      "last_verified_days_ago": 0,
+      "hsds": {
+        "schema": "openreferral-hsds-3.0",
+        "status": "active"
+      }
+    },
+    {
+      "resource_id": "R0007",
+      "name": "Keystone Surgery Center",
+      "service_type": "healthcare",
+      "address": "10005 Main Street",
+      "phone": "",
+      "hours": "Call for hours",
+      "url": "",
+      "lat": 29.676144,
+      "lon": -95.426869,
+      "zip_zone": 1,
+      "capacity": 13,
+      "max_income": 0,
+      "min_household_size": 0,
+      "last_verified_days_ago": 0,
+      "hsds": {
+        "schema": "openreferral-hsds-3.0",
+        "status": "active"
+      }
+    },
+    {
+      "resource_id": "R0008",
+      "name": "NextLevel Urgent Care",
+      "service_type": "healthcare",
+      "address": "4002 FM 762 Rosenberg",
+      "phone": "",
+      "hours": "Mo-Su 09:00-21:00",
+      "url": "",
+      "lat": 29.5442509,
+      "lon": -95.7448867,
+      "zip_zone": 0,
+      "capacity": 14,
+      "max_income": 0,
+      "min_household_size": 0,
+      "last_verified_days_ago": 0,
+      "hsds": {
+        "schema": "openreferral-hsds-3.0",
+        "status": "active"
+      }
+    },
+    {
+      "resource_id": "R0009",
+      "name": "La Petite Academy",
+      "service_type": "childcare",
+      "address": "",
+      "phone": "",
+      "hours": "Call for hours",
+      "url": "",
+      "lat": 30.0696586,
+      "lon": -95.2168999,
+      "zip_zone": 5,
+      "capacity": 10,
+      "max_income": 0,
+      "min_household_size": 0,
+      "last_verified_days_ago": 0,
+      "hsds": {
+        "schema": "openreferral-hsds-3.0",
+        "status": "active"
+      }
+    },
+    {
+      "resource_id": "R0010",
+      "name": "Little Angels Daycare",
+      "service_type": "childcare",
+      "address": "",
+      "phone": "",
+      "hours": "Call for hours",
+      "url": "",
+      "lat": 29.8002779,
+      "lon": -95.752729,
+      "zip_zone": 2,
+      "capacity": 29,
+      "max_income": 0,
+      "min_household_size": 0,
+      "last_verified_days_ago": 0,
+      "hsds": {
+        "schema": "openreferral-hsds-3.0",
+        "status": "active"
+      }
+    },
+    {
+      "resource_id": "R0011",
+      "name": "Kindershine Academy",
+      "service_type": "childcare",
+      "address": "",
+      "phone": "",
+      "hours": "Call for hours",
+      "url": "",
+      "lat": 29.8322569,
+      "lon": -95.7038735,
+      "zip_zone": 2,
+      "capacity": 17,
+      "max_income": 0,
+      "min_household_size": 0,
+      "last_verified_days_ago": 0,
+      "hsds": {
+        "schema": "openreferral-hsds-3.0",
+        "status": "active"
+      }
+    },
+    {
+      "resource_id": "R0012",
+      "name": "Kidco Day Care & Learning Center",
+      "service_type": "childcare",
+      "address": "",
+      "phone": "",
+      "hours": "Call for hours",
+      "url": "",
+      "lat": 29.8025726,
+      "lon": -95.7200915,
+      "zip_zone": 2,
+      "capacity": 12,
+      "max_income": 0,
+      "min_household_size": 0,
+      "last_verified_days_ago": 0,
+      "hsds": {
+        "schema": "openreferral-hsds-3.0",
+        "status": "active"
+      }
+    },
+    {
+      "resource_id": "R0013",
+      "name": "Arts and Tasks",
+      "service_type": "childcare",
+      "address": "",
+      "phone": "",
+      "hours": "Call for hours",
+      "url": "",
+      "lat": 29.8497394,
+      "lon": -95.6838321,
+      "zip_zone": 2,
+      "capacity": 24,
+      "max_income": 0,
+      "min_household_size": 0,
+      "last_verified_days_ago": 0,
+      "hsds": {
+        "schema": "openreferral-hsds-3.0",
+        "status": "active"
+      }
+    },
+    {
+      "resource_id": "R0014",
+      "name": "Shelter D2",
+      "service_type": "housing",
+      "address": "",
+      "phone": "",
+      "hours": "Call for hours",
+      "url": "",
+      "lat": 29.8085941,
+      "lon": -95.6692026,
+      "zip_zone": 2,
+      "capacity": 20,
+      "max_income": 0,
+      "min_household_size": 0,
+      "last_verified_days_ago": 0,
+      "hsds": {
+        "schema": "openreferral-hsds-3.0",
+        "status": "active"
+      }
+    },
+    {
+      "resource_id": "R0015",
+      "name": "Shelter D1",
+      "service_type": "housing",
+      "address": "",
+      "phone": "",
+      "hours": "Call for hours",
+      "url": "",
+      "lat": 29.8084196,
+      "lon": -95.6692267,
+      "zip_zone": 2,
+      "capacity": 32,
+      "max_income": 0,
+      "min_household_size": 0,
+      "last_verified_days_ago": 0,
+      "hsds": {
+        "schema": "openreferral-hsds-3.0",
+        "status": "active"
+      }
+    },
+    {
+      "resource_id": "R0016",
+      "name": "Shelter F2",
+      "service_type": "housing",
+      "address": "",
+      "phone": "",
+      "hours": "Call for hours",
+      "url": "",
+      "lat": 29.8109022,
+      "lon": -95.6706624,
+      "zip_zone": 2,
+      "capacity": 14,
+      "max_income": 0,
+      "min_household_size": 0,
+      "last_verified_days_ago": 0,
+      "hsds": {
+        "schema": "openreferral-hsds-3.0",
+        "status": "active"
+      }
+    },
+    {
+      "resource_id": "R0017",
+      "name": "Shelter F1",
+      "service_type": "housing",
+      "address": "",
+      "phone": "",
+      "hours": "Call for hours",
+      "url": "",
+      "lat": 29.8108522,
+      "lon": -95.670431,
+      "zip_zone": 2,
+      "capacity": 21,
+      "max_income": 0,
+      "min_household_size": 0,
+      "last_verified_days_ago": 0,
+      "hsds": {
+        "schema": "openreferral-hsds-3.0",
+        "status": "active"
+      }
+    },
+    {
+      "resource_id": "R0018",
+      "name": "Laugh N' Discover",
+      "service_type": "childcare",
+      "address": "",
+      "phone": "",
+      "hours": "Call for hours",
+      "url": "",
+      "lat": 29.8832603,
+      "lon": -95.5237621,
+      "zip_zone": 2,
+      "capacity": 24,
+      "max_income": 0,
+      "min_household_size": 0,
+      "last_verified_days_ago": 0,
+      "hsds": {
+        "schema": "openreferral-hsds-3.0",
+        "status": "active"
+      }
+    },
+    {
+      "resource_id": "R0019",
+      "name": "Children's Learning Adventure",
+      "service_type": "childcare",
+      "address": "",
+      "phone": "",
+      "hours": "Call for hours",
+      "url": "",
+      "lat": 29.9336051,
+      "lon": -95.2521918,
+      "zip_zone": 5,
+      "capacity": 10,
+      "max_income": 0,
+      "min_household_size": 0,
+      "last_verified_days_ago": 0,
+      "hsds": {
+        "schema": "openreferral-hsds-3.0",
+        "status": "active"
+      }
+    },
+    {
+      "resource_id": "R0020",
+      "name": "Ajilon",
+      "service_type": "employment",
+      "address": "20 Greenway Plaza Houston",
+      "phone": "+1-713-599-1111",
+      "hours": "Mo-Fr 08:00-17:00",
+      "url": "https://www.ajilon.com/locations/houston-tx-staffing-agencies/",
+      "lat": 29.7317636,
+      "lon": -95.4389506,
+      "zip_zone": 3,
+      "capacity": 21,
+      "max_income": 0,
+      "min_household_size": 0,
+      "last_verified_days_ago": 0,
+      "hsds": {
+        "schema": "openreferral-hsds-3.0",
+        "status": "active"
+      }
+    },
+    {
+      "resource_id": "R0021",
+      "name": "Luxor Staffing",
+      "service_type": "employment",
+      "address": "5768A Hollister Street Houston",
+      "phone": "",
+      "hours": "Call for hours",
+      "url": "",
+      "lat": 29.8503441,
+      "lon": -95.5033176,
+      "zip_zone": 2,
+      "capacity": 18,
+      "max_income": 0,
+      "min_household_size": 0,
+      "last_verified_days_ago": 0,
+      "hsds": {
+        "schema": "openreferral-hsds-3.0",
+        "status": "active"
+      }
+    },
+    {
+      "resource_id": "R0022",
+      "name": "Core Personnel",
+      "service_type": "employment",
+      "address": "11200 Northwest Freeway Houston",
+      "phone": "",
+      "hours": "Call for hours",
+      "url": "",
+      "lat": 29.819889,
+      "lon": -95.4679544,
+      "zip_zone": 2,
+      "capacity": 20,
+      "max_income": 0,
+      "min_household_size": 0,
+      "last_verified_days_ago": 0,
+      "hsds": {
+        "schema": "openreferral-hsds-3.0",
+        "status": "active"
+      }
+    },
+    {
+      "resource_id": "R0023",
+      "name": "Saint Andrews Methodist Church Food Bank",
+      "service_type": "food",
+      "address": "",
+      "phone": "",
+      "hours": "Tu 11:00-12:00+ \"end time not posted, best guess\"",
+      "url": "",
+      "lat": 29.8537789,
+      "lon": -95.4189916,
+      "zip_zone": 3,
+      "capacity": 31,
+      "max_income": 0,
+      "min_household_size": 0,
+      "last_verified_days_ago": 0,
+      "hsds": {
+        "schema": "openreferral-hsds-3.0",
+        "status": "active"
+      }
+    },
+    {
+      "resource_id": "R0024",
+      "name": "Food Pantry - ICNA Relief Houston",
+      "service_type": "food",
+      "address": "5645 Hillcroft Avenue Houston",
+      "phone": "+1-888-905-4262",
+      "hours": "Tu-Fr 16:15-18:30; Sa 12:15-14:15",
+      "url": "https://www.icnarelief.org/",
+      "lat": 29.7210126,
+      "lon": -95.4998932,
+      "zip_zone": 2,
+      "capacity": 34,
+      "max_income": 0,
+      "min_household_size": 0,
+      "last_verified_days_ago": 0,
+      "hsds": {
+        "schema": "openreferral-hsds-3.0",
+        "status": "active"
+      }
+    },
+    {
+      "resource_id": "R0025",
+      "name": "PrideStaff",
+      "service_type": "employment",
+      "address": "",
+      "phone": "",
+      "hours": "Call for hours",
+      "url": "",
+      "lat": 29.6280547,
+      "lon": -95.2381694,
+      "zip_zone": 1,
+      "capacity": 34,
+      "max_income": 0,
+      "min_household_size": 0,
+      "last_verified_days_ago": 0,
+      "hsds": {
+        "schema": "openreferral-hsds-3.0",
+        "status": "active"
+      }
+    },
+    {
+      "resource_id": "R0026",
+      "name": "Workforce Solutions",
+      "service_type": "employment",
+      "address": "17725 Tomball Parkway Houston",
+      "phone": "",
+      "hours": "Call for hours",
+      "url": "",
+      "lat": 29.9580644,
+      "lon": -95.5482383,
+      "zip_zone": 4,
+      "capacity": 24,
+      "max_income": 0,
+      "min_household_size": 0,
+      "last_verified_days_ago": 0,
+      "hsds": {
+        "schema": "openreferral-hsds-3.0",
+        "status": "active"
+      }
+    },
+    {
+      "resource_id": "R0027",
+      "name": "Magnum Staffing Services, Inc.",
+      "service_type": "employment",
+      "address": "2500 East T C Jester Boulevard Houston",
+      "phone": "+1-713-658-0068",
+      "hours": "Call for hours",
+      "url": "https://www.magnumstaffing.com",
+      "lat": 29.8078891,
+      "lon": -95.4368897,
+      "zip_zone": 3,
+      "capacity": 17,
+      "max_income": 0,
+      "min_household_size": 0,
+      "last_verified_days_ago": 0,
+      "hsds": {
+        "schema": "openreferral-hsds-3.0",
+        "status": "active"
+      }
+    },
+    {
+      "resource_id": "R0028",
+      "name": "Precise Personnel",
+      "service_type": "employment",
+      "address": "10610 Northwest Freeway Houston",
+      "phone": "+1 832-962-7945",
+      "hours": "Mo-Fr 08:00-17:00",
+      "url": "",
+      "lat": 29.8137782,
+      "lon": -95.460619,
+      "zip_zone": 2,
+      "capacity": 19,
+      "max_income": 0,
+      "min_household_size": 0,
+      "last_verified_days_ago": 0,
+      "hsds": {
+        "schema": "openreferral-hsds-3.0",
+        "status": "active"
+      }
+    },
+    {
+      "resource_id": "R0029",
+      "name": "Post Oak Pavilion",
+      "service_type": "housing",
+      "address": "",
+      "phone": "",
+      "hours": "Call for hours",
+      "url": "",
+      "lat": 30.0336154,
+      "lon": -95.3926026,
+      "zip_zone": 5,
+      "capacity": 33,
+      "max_income": 0,
+      "min_household_size": 0,
+      "last_verified_days_ago": 0,
+      "hsds": {
+        "schema": "openreferral-hsds-3.0",
+        "status": "active"
+      }
+    },
+    {
+      "resource_id": "R0030",
+      "name": "Fred Grundemeyer Gazebo",
+      "service_type": "housing",
+      "address": "",
+      "phone": "",
+      "hours": "Call for hours",
+      "url": "",
+      "lat": 30.0388679,
+      "lon": -95.535306,
+      "zip_zone": 4,
+      "capacity": 28,
+      "max_income": 0,
+      "min_household_size": 0,
+      "last_verified_days_ago": 0,
+      "hsds": {
+        "schema": "openreferral-hsds-3.0",
+        "status": "active"
+      }
+    },
+    {
+      "resource_id": "R0031",
+      "name": "Magnum Staffing",
+      "service_type": "employment",
+      "address": "10801 Hammerly Boulevard Houston",
+      "phone": "+1 713 658 0000",
+      "hours": "Mo-Fr 08:00-17:00",
+      "url": "https://www.magnumstaffing.com",
+      "lat": 29.8119554,
+      "lon": -95.5676785,
+      "zip_zone": 2,
+      "capacity": 39,
+      "max_income": 0,
+      "min_household_size": 0,
+      "last_verified_days_ago": 0,
+      "hsds": {
+        "schema": "openreferral-hsds-3.0",
+        "status": "active"
+      }
+    },
+    {
+      "resource_id": "R0032",
+      "name": "H-E-B Lone Star Pavillion",
+      "service_type": "housing",
+      "address": "",
+      "phone": "",
+      "hours": "Call for hours",
+      "url": "https://www.houstonzoo.org/host-an-event/picnics/",
+      "lat": 29.7134616,
+      "lon": -95.3924368,
+      "zip_zone": 3,
+      "capacity": 20,
+      "max_income": 0,
+      "min_household_size": 0,
+      "last_verified_days_ago": 0,
+      "hsds": {
+        "schema": "openreferral-hsds-3.0",
+        "status": "active"
+      }
+    },
+    {
+      "resource_id": "R0033",
+      "name": "Committal Shelter A",
+      "service_type": "housing",
+      "address": "",
+      "phone": "",
+      "hours": "Call for hours",
+      "url": "",
+      "lat": 29.9337874,
+      "lon": -95.4527311,
+      "zip_zone": 4,
+      "capacity": 11,
+      "max_income": 0,
+      "min_household_size": 0,
+      "last_verified_days_ago": 0,
+      "hsds": {
+        "schema": "openreferral-hsds-3.0",
+        "status": "active"
+      }
+    }
+  ]
+}
